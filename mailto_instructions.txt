@@ -1,0 +1,26 @@
+// Add this code to the bottom of script.js to enable mailto functionality
+
+// Replace the simulateFormSubmission function with this version:
+/* 
+async function simulateFormSubmission(data) {
+    // Create mailto link with pre-filled data
+    const subject = `Portfolio Contact from ${data.name}`;
+    const body = `Name: ${data.name}%0D%0AEmail: ${data.email}%0D%0A%0D%0AMessage:%0D%0A${data.message}`;
+    
+    const mailtoLink = `mailto:vikassinghkandari1@gmail.com?subject=${encodeURIComponent(subject)}&body=${body}`;
+    
+    // Open email client
+    window.location.href = mailtoLink;
+    
+    return new Promise((resolve) => {
+        setTimeout(() => {
+            resolve();
+        }, 500);
+    });
+}
+*/
+
+// Instructions:
+// 1. Find the simulateFormSubmission function in script.js (around line 545)
+// 2. Replace it with the version above (uncommented)
+// 3. This will open the user's email client with pre-filled data when they submit the contact form

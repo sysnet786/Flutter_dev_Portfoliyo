@@ -1,0 +1,880 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Vikas Singh - Mobile App Engineer & Flutter Developer. Experienced in building scalable mobile & web applications with Flutter, Riverpod, REST APIs, and more.">
+    <meta name="keywords"
+        content="Flutter Developer, Mobile App Engineer, Vikas Singh, Freelancer, Riverpod, REST APIs, Firebase">
+    <meta name="author" content="Vikas Singh">
+
+    <!-- Open Graph Meta Tags -->
+    <meta property="og:title" content="Vikas Singh - Mobile App Engineer">
+    <meta property="og:description"
+        content="Professional Flutter Developer specializing in scalable mobile applications">
+    <meta property="og:type" content="website">
+
+    <title>Vikas Singh - Mobile App Engineer | Flutter Developer</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- Header / Navigation -->
+    <header id="header" class="header">
+        <nav class="navbar container">
+            <div class="nav-brand">
+                <a href="#home" class="brand-link">
+                    <span class="brand-name">Vikas Singh</span>
+                    <span class="brand-title">Flutter Dev</span>
+                </a>
+            </div>
+
+            <div class="nav-menu" id="navMenu">
+                <ul class="nav-list">
+                    <li class="nav-item"><a href="#home" class="nav-link active">Home</a></li>
+                    <li class="nav-item"><a href="#about" class="nav-link">About</a></li>
+                    <li class="nav-item"><a href="#skills" class="nav-link">Skills</a></li>
+                    <li class="nav-item"><a href="#projects" class="nav-link">Projects</a></li>
+                    <li class="nav-item"><a href="#experience" class="nav-link">Experience</a></li>
+                    <li class="nav-item"><a href="#education" class="nav-link">Education</a></li>
+                    <li class="nav-item"><a href="#blog" class="nav-link">Blog</a></li>
+                    <li class="nav-item"><a href="#contact" class="nav-link">Contact</a></li>
+                </ul>
+                <a href="#contact" class="btn btn-primary hire-btn">Hire Me</a>
+            </div>
+
+            <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
+                <span class="hamburger"></span>
+            </button>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero section">
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-text">
+                    <h1 class="hero-title animate-fade-in">
+                        Hi, I'm a <span class="gradient-text">Mobile App Engineer</span>
+                    </h1>
+                    <div class="hero-subtitle">
+                        <span class="typed-text"></span>
+                        <span class="cursor">|</span>
+                    </div>
+                    <p class="hero-description animate-fade-in-delay-1">
+                        Passionate about building scalable mobile and web applications from design to deployment.
+                        Specializing in Flutter development with expertise in state management, authentication, and
+                        cloud services.
+                    </p>
+                    <div class="hero-buttons animate-fade-in-delay-2">
+                        <a href="#projects" class="btn btn-primary">
+                            <i class="fas fa-folder-open"></i> View Projects
+                        </a>
+                        <a href="#contact" class="btn btn-outline">
+                            <i class="fas fa-envelope"></i> Contact Me
+                        </a>
+                    </div>
+                </div>
+
+                <div class="hero-image animate-float">
+                    <div class="image-wrapper">
+                        <svg class="developer-illustration" viewBox="0 0 500 500" xmlns="http://www.w3.org/2000/svg">
+                            <!-- Background Circle -->
+                            <defs>
+                                <linearGradient id="bgGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+                                    <stop offset="0%" style="stop-color:#3b82f6;stop-opacity:0.2" />
+                                    <stop offset="100%" style="stop-color:#1d4ed8;stop-opacity:0.3" />
+                                </linearGradient>
+                                <linearGradient id="codeGradient" x1="0%" y1="0%" x2="100%" y2="0%">
+                                    <stop offset="0%" style="stop-color:#3b82f6;stop-opacity:1" />
+                                    <stop offset="100%" style="stop-color:#1d4ed8;stop-opacity:1" />
+                                </linearGradient>
+                            </defs>
+
+                            <!-- Background -->
+                            <circle cx="250" cy="250" r="200" fill="url(#bgGradient)" />
+
+                            <!-- Code Editor -->
+                            <rect x="150" y="150" width="200" height="240" rx="10" fill="#1e293b" opacity="0.9" />
+                            <rect x="150" y="150" width="200" height="30" rx="10" fill="url(#codeGradient)" />
+
+                            <!-- Editor Dots -->
+                            <circle cx="165" cy="165" r="4" fill="#ef4444" />
+                            <circle cx="180" cy="165" r="4" fill="#fbbf24" />
+                            <circle cx="195" cy="165" r="4" fill="#10b981" />
+
+                            <!-- Code Lines -->
+                            <rect x="165" y="195" width="80" height="4" rx="2" fill="#3b82f6" opacity="0.6" />
+                            <rect x="165" y="210" width="120" height="4" rx="2" fill="#60a5fa" opacity="0.6" />
+                            <rect x="175" y="225" width="90" height="4" rx="2" fill="#93c5fd" opacity="0.6" />
+                            <rect x="175" y="240" width="110" height="4" rx="2" fill="#60a5fa" opacity="0.6" />
+                            <rect x="165" y="255" width="70" height="4" rx="2" fill="#3b82f6" opacity="0.6" />
+
+                            <rect x="165" y="280" width="95" height="4" rx="2" fill="#3b82f6" opacity="0.6" />
+                            <rect x="175" y="295" width="100" height="4" rx="2" fill="#60a5fa" opacity="0.6" />
+                            <rect x="175" y="310" width="85" height="4" rx="2" fill="#93c5fd" opacity="0.6" />
+                            <rect x="165" y="325" width="75" height="4" rx="2" fill="#3b82f6" opacity="0.6" />
+
+                            <!-- Mobile Phone -->
+                            <rect x="280" y="200" width="80" height="140" rx="8" fill="#1e293b" opacity="0.9" />
+                            <rect x="285" y="210" width="70" height="110" rx="4" fill="#3b82f6" opacity="0.3" />
+                            <circle cx="320" cy="330" r="6" fill="#3b82f6" opacity="0.5" />
+
+                            <!-- Floating Elements -->
+                            <circle cx="120" cy="200" r="8" fill="#3b82f6" opacity="0.4" class="float-1" />
+                            <circle cx="380" cy="180" r="6" fill="#60a5fa" opacity="0.5" class="float-2" />
+                            <circle cx="390" cy="300" r="10" fill="#93c5fd" opacity="0.3" class="float-3" />
+                            <circle cx="130" cy="320" r="7" fill="#3b82f6" opacity="0.4" class="float-1" />
+                        </svg>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Me Section -->
+    <section id="about" class="about section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">About Me</h2>
+                <div class="title-underline"></div>
+            </div>
+
+            <div class="about-content-grid">
+                <!-- Main Profile Card with 3D Effect -->
+                <div class="about-profile-card">
+                    <div class="profile-card-inner">
+                        <div class="profile-header">
+                            <div class="profile-avatar">
+                                <i class="fas fa-user-tie"></i>
+                            </div>
+                            <h3 class="profile-name">Vikas Singh</h3>
+                            <p class="profile-title">Mobile App Engineer</p>
+                            <div class="profile-location">
+                                <i class="fas fa-map-marker-alt"></i>
+                                <span>Faridabad, New Delhi • From Uttarakhand</span>
+                            </div>
+                        </div>
+
+                        <div class="profile-summary">
+                            <p>Experienced Flutter developer specializing in building <strong>scalable mobile and web
+                                    applications</strong> from concept to deployment. I bring ideas to life with clean
+                                code, modern UI/UX, and robust architecture.</p>
+                        </div>
+
+                        <div class="profile-stats">
+                            <div class="stat-box">
+                                <div class="stat-number">6+</div>
+                                <div class="stat-label">Projects</div>
+                            </div>
+                            <div class="stat-box">
+                                <div class="stat-number">100K+</div>
+                                <div class="stat-label">App Downloads</div>
+                            </div>
+                            <div class="stat-box">
+                                <div class="stat-number">3+</div>
+                                <div class="stat-label">Years Experience</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Expertise Cards -->
+                <div class="expertise-cards">
+                    <div class="expertise-card card-3d">
+                        <div class="card-icon-wrapper">
+                            <i class="fas fa-mobile-alt"></i>
+                        </div>
+                        <h4 class="card-title">Mobile Development</h4>
+                        <ul class="card-list">
+                            <li>Flutter & Dart Expert</li>
+                            <li>iOS & Android Apps</li>
+                            <li>Cross-platform Solutions</li>
+                        </ul>
+                    </div>
+
+                    <div class="expertise-card card-3d">
+                        <div class="card-icon-wrapper">
+                            <i class="fas fa-code"></i>
+                        </div>
+                        <h4 class="card-title">Full-Stack Development</h4>
+                        <ul class="card-list">
+                            <li>REST APIs & Backend</li>
+                            <li>Django & Python</li>
+                            <li>Database Design</li>
+                        </ul>
+                    </div>
+
+                    <div class="expertise-card card-3d">
+                        <div class="card-icon-wrapper">
+                            <i class="fas fa-rocket"></i>
+                        </div>
+                        <h4 class="card-title">Deployment & DevOps</h4>
+                        <ul class="card-list">
+                            <li>CI/CD (CodeMagic)</li>
+                            <li>App Store Publishing</li>
+                            <li>Cloud Integration</li>
+                        </ul>
+                    </div>
+
+                    <div class="expertise-card card-3d">
+                        <div class="card-icon-wrapper">
+                            <i class="fas fa-paint-brush"></i>
+                        </div>
+                        <h4 class="card-title">UI/UX Design</h4>
+                        <ul class="card-list">
+                            <li>Figma & Canva</li>
+                            <li>Responsive Design</li>
+                            <li>User-Centered Approach</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- Skills Section -->
+    <section id="skills" class="skills section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Skills & Technologies</h2>
+                <div class="title-underline"></div>
+            </div>
+
+            <div class="skills-grid">
+                <!-- Skill Card 1 -->
+                <div class="skill-card">
+                    <div class="skill-icon">
+                        <i class="fab fa-flutter"></i>
+                    </div>
+                    <h3 class="skill-name">Flutter</h3>
+                    <div class="skill-progress">
+                        <div class="progress-bar" data-progress="95"></div>
+                    </div>
+                    <span class="skill-percentage">95%</span>
+                </div>
+
+                <!-- Skill Card 2 -->
+                <div class="skill-card">
+                    <div class="skill-icon">
+                        <i class="fas fa-code"></i>
+                    </div>
+                    <h3 class="skill-name">Dart</h3>
+                    <div class="skill-progress">
+                        <div class="progress-bar" data-progress="90"></div>
+                    </div>
+                    <span class="skill-percentage">90%</span>
+                </div>
+
+                <!-- Skill Card 3 -->
+                <div class="skill-card">
+                    <div class="skill-icon">
+                        <i class="fas fa-layer-group"></i>
+                    </div>
+                    <h3 class="skill-name">Riverpod</h3>
+                    <div class="skill-progress">
+                        <div class="progress-bar" data-progress="85"></div>
+                    </div>
+                    <span class="skill-percentage">85%</span>
+                </div>
+
+                <!-- Skill Card 4 -->
+                <div class="skill-card">
+                    <div class="skill-icon">
+                        <i class="fas fa-server"></i>
+                    </div>
+                    <h3 class="skill-name">REST APIs</h3>
+                    <div class="skill-progress">
+                        <div class="progress-bar" data-progress="90"></div>
+                    </div>
+                    <span class="skill-percentage">90%</span>
+                </div>
+
+                <!-- Skill Card 5 -->
+                <div class="skill-card">
+                    <div class="skill-icon">
+                        <i class="fas fa-lock"></i>
+                    </div>
+                    <h3 class="skill-name">JWT Auth</h3>
+                    <div class="skill-progress">
+                        <div class="progress-bar" data-progress="85"></div>
+                    </div>
+                    <span class="skill-percentage">85%</span>
+                </div>
+
+                <!-- Skill Card 6 -->
+                <div class="skill-card">
+                    <div class="skill-icon">
+                        <i class="fab fa-google"></i>
+                    </div>
+                    <h3 class="skill-name">Firebase</h3>
+                    <div class="skill-progress">
+                        <div class="progress-bar" data-progress="80"></div>
+                    </div>
+                    <span class="skill-percentage">80%</span>
+                </div>
+
+                <!-- Skill Card 7 -->
+                <div class="skill-card">
+                    <div class="skill-icon">
+                        <i class="fab fa-html5"></i>
+                    </div>
+                    <h3 class="skill-name">HTML/CSS/JS</h3>
+                    <div class="skill-progress">
+                        <div class="progress-bar" data-progress="75"></div>
+                    </div>
+                    <span class="skill-percentage">75%</span>
+                </div>
+
+                <!-- Skill Card 8 -->
+                <div class="skill-card">
+                    <div class="skill-icon">
+                        <i class="fab fa-git-alt"></i>
+                    </div>
+                    <h3 class="skill-name">Git & Deployment</h3>
+                    <div class="skill-progress">
+                        <div class="progress-bar" data-progress="85"></div>
+                    </div>
+                    <span class="skill-percentage">85%</span>
+                </div>
+
+                <!-- Skill Card 9 -->
+                <div class="skill-card">
+                    <div class="skill-icon">
+                        <i class="fas fa-paint-brush"></i>
+                    </div>
+                    <h3 class="skill-name">UI/UX</h3>
+                    <div class="skill-progress">
+                        <div class="progress-bar" data-progress="80"></div>
+                    </div>
+                    <span class="skill-percentage">80%</span>
+                </div>
+
+                <!-- Skill Card 10 -->
+                <div class="skill-card">
+                    <div class="skill-icon">
+                        <i class="fab fa-python"></i>
+                    </div>
+                    <h3 class="skill-name">Django/DRF</h3>
+                    <div class="skill-progress">
+                        <div class="progress-bar" data-progress="70"></div>
+                    </div>
+                    <span class="skill-percentage">70%</span>
+                </div>
+
+                <!-- Skill Card 11 -->
+                <div class="skill-card">
+                    <div class="skill-icon">
+                        <i class="fab fa-java"></i>
+                    </div>
+                    <h3 class="skill-name">Java</h3>
+                    <div class="skill-progress">
+                        <div class="progress-bar" data-progress="65"></div>
+                    </div>
+                    <span class="skill-percentage">65%</span>
+                </div>
+
+                <!-- Skill Card 12 -->
+                <div class="skill-card">
+                    <div class="skill-icon">
+                        <i class="fab fa-python"></i>
+                    </div>
+                    <h3 class="skill-name">Python</h3>
+                    <div class="skill-progress">
+                        <div class="progress-bar" data-progress="75"></div>
+                    </div>
+                    <span class="skill-percentage">75%</span>
+                </div>
+
+                <!-- Skill Card 13 -->
+                <div class="skill-card">
+                    <div class="skill-icon">
+                        <i class="fab fa-figma"></i>
+                    </div>
+                    <h3 class="skill-name">Figma/Canva</h3>
+                    <div class="skill-progress">
+                        <div class="progress-bar" data-progress="80"></div>
+                    </div>
+                    <span class="skill-percentage">80%</span>
+                </div>
+
+                <!-- Skill Card 14 -->
+                <div class="skill-card">
+                    <div class="skill-icon">
+                        <i class="fas fa-infinity"></i>
+                    </div>
+                    <h3 class="skill-name">CI/CD</h3>
+                    <div class="skill-progress">
+                        <div class="progress-bar" data-progress="85"></div>
+                    </div>
+                    <span class="skill-percentage">85%</span>
+                </div>
+
+                <!-- Skill Card 15 -->
+                <div class="skill-card">
+                    <div class="skill-icon">
+                        <i class="fas fa-cubes"></i>
+                    </div>
+                    <h3 class="skill-name">Provider/GetX</h3>
+                    <div class="skill-progress">
+                        <div class="progress-bar" data-progress="80"></div>
+                    </div>
+                    <span class="skill-percentage">80%</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="projects section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Featured Projects</h2>
+                <div class="title-underline"></div>
+                <p class="section-subtitle">Showcasing professional work across freelance and enterprise projects</p>
+            </div>
+
+            <div class="projects-grid">
+                <!-- Project 1: DocLogBook -->
+                <div class="project-card" data-project="doclogbook">
+                    <div class="project-badge freelance">Freelance</div>
+                    <div class="project-icon">
+                        <i class="fas fa-book-medical"></i>
+                    </div>
+                    <h3 class="project-title">DocLogBook</h3>
+                    <p class="project-tagline">Professional Record Management App</p>
+                    <div class="project-stats">
+                        <span class="stat-item"><i class="fas fa-download"></i> 2K+ Downloads</span>
+                        <span class="stat-item"><i class="fas fa-clock"></i> 2 Months</span>
+                    </div>
+                    <button class="btn btn-secondary project-btn">View Details</button>
+                </div>
+
+                <!-- Project 2: DealaLead -->
+                <div class="project-card" data-project="dealalead">
+                    <div class="project-badge freelance">Freelance</div>
+                    <div class="project-icon">
+                        <i class="fas fa-building"></i>
+                    </div>
+                    <h3 class="project-title">DealaLead</h3>
+                    <p class="project-tagline">Real Estate Platform</p>
+                    <div class="project-stats">
+                        <span class="stat-item"><i class="fas fa-mobile-alt"></i> Web & App</span>
+                        <span class="stat-item"><i class="fas fa-layer-group"></i> Riverpod</span>
+                    </div>
+                    <button class="btn btn-secondary project-btn">View Details</button>
+                </div>
+
+                <!-- Project 3: Mobizone -->
+                <div class="project-card" data-project="mobizone">
+                    <div class="project-badge company">Company</div>
+                    <div class="project-icon">
+                        <i class="fas fa-briefcase"></i>
+                    </div>
+                    <h3 class="project-title">Mobizone</h3>
+                    <p class="project-tagline">Enterprise Asset Management</p>
+                    <div class="project-stats">
+                        <span class="stat-item"><i class="fas fa-exchange-alt"></i> Java to Flutter</span>
+                        <span class="stat-item"><i class="fas fa-industry"></i> Enterprise</span>
+                    </div>
+                    <button class="btn btn-secondary project-btn">View Details</button>
+                </div>
+
+                <!-- Project 4: Vimukti Sanstha -->
+                <div class="project-card" data-project="vimukti">
+                    <div class="project-badge company">Company</div>
+                    <div class="project-icon">
+                        <i class="fas fa-chalkboard-teacher"></i>
+                    </div>
+                    <h3 class="project-title">Vimukti Sanstha</h3>
+                    <p class="project-tagline">Teacher Management System</p>
+                    <div class="project-stats">
+                        <span class="stat-item"><i class="fas fa-calendar-check"></i> Attendance</span>
+                        <span class="stat-item"><i class="fas fa-comments"></i> Chat</span>
+                    </div>
+                    <button class="btn btn-secondary project-btn">View Details</button>
+                </div>
+
+                <!-- Project 5: MobiBot -->
+                <div class="project-card" data-project="mobibot">
+                    <div class="project-badge company">Company</div>
+                    <div class="project-icon">
+                        <i class="fas fa-robot"></i>
+                    </div>
+                    <h3 class="project-title">MobiBot</h3>
+                    <p class="project-tagline">AI Assistant (Gemini API)</p>
+                    <div class="project-stats">
+                        <span class="stat-item"><i class="fas fa-brain"></i> AI Powered</span>
+                        <span class="stat-item"><i class="fas fa-users"></i> Internal Tool</span>
+                    </div>
+                    <button class="btn btn-secondary project-btn">View Details</button>
+                </div>
+
+                <!-- Project 6: Biztura -->
+                <div class="project-card" data-project="biztura">
+                    <div class="project-badge freelance">Freelance</div>
+                    <div class="project-icon">
+                        <i class="fas fa-spa"></i>
+                    </div>
+                    <h3 class="project-title">Biztura</h3>
+                    <p class="project-tagline">Multi-studio Yoga & Wellness</p>
+                    <div class="project-stats">
+                        <span class="stat-item"><i class="fas fa-calendar-alt"></i> Classes</span>
+                        <span class="stat-item"><i class="fas fa-dollar-sign"></i> Payments</span>
+                    </div>
+                    <button class="btn btn-secondary project-btn">View Details</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Project Modal -->
+    <div id="projectModal" class="modal">
+        <div class="modal-content">
+            <button class="modal-close" id="modalClose" aria-label="Close modal">
+                <i class="fas fa-times"></i>
+            </button>
+            <div class="modal-body" id="modalBody">
+                <!-- Content will be dynamically loaded -->
+            </div>
+        </div>
+    </div>
+
+    <!-- Experience Section -->
+    <section id="experience" class="experience section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Experience</h2>
+                <div class="title-underline"></div>
+            </div>
+
+            <div class="experience-content">
+                <div class="experience-column">
+                    <div class="experience-header">
+                        <i class="fas fa-briefcase"></i>
+                        <h3>Freelance Projects</h3>
+                    </div>
+                    <div class="timeline">
+                        <div class="timeline-item">
+                            <div class="timeline-marker"></div>
+                            <div class="timeline-content">
+                                <h4>DocLogBook</h4>
+                                <p>Professional medical record management application</p>
+                                <span class="timeline-tag">Solo Developer</span>
+                            </div>
+                        </div>
+                        <div class="timeline-item">
+                            <div class="timeline-marker"></div>
+                            <div class="timeline-content">
+                                <h4>DealaLead</h4>
+                                <p>Complete real estate web & mobile platform</p>
+                                <span class="timeline-tag">Design to Deployment</span>
+                            </div>
+                        </div>
+                        <div class="timeline-item">
+                            <div class="timeline-marker"></div>
+                            <div class="timeline-content">
+                                <h4>Biztura</h4>
+                                <p>Multi-studio yoga and wellness management system</p>
+                                <span class="timeline-tag">Full-Stack</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="experience-highlight">
+                        <i class="fas fa-star"></i>
+                        <p><strong>Solo Responsibility:</strong> End-to-end project ownership from client meetings to
+                            deployment</p>
+                    </div>
+                </div>
+
+                <div class="experience-column">
+                    <div class="experience-header">
+                        <i class="fas fa-building"></i>
+                        <h3>Company Experience</h3>
+                    </div>
+                    <div class="company-info">
+                        <h4 class="company-name">Sysnet Global Technology Pvt. Ltd.</h4>
+                        <p class="company-location"><i class="fas fa-map-marker-alt"></i> Okhla, New Delhi</p>
+                    </div>
+                    <div class="timeline">
+                        <div class="timeline-item">
+                            <div class="timeline-marker"></div>
+                            <div class="timeline-content">
+                                <h4>Mobizone</h4>
+                                <p>Enterprise asset management system migration</p>
+                                <span class="timeline-tag">Java → Flutter</span>
+                            </div>
+                        </div>
+                        <div class="timeline-item">
+                            <div class="timeline-marker"></div>
+                            <div class="timeline-content">
+                                <h4>Vimukti Sanstha</h4>
+                                <p>Teacher attendance and leave management</p>
+                                <span class="timeline-tag">Enterprise Solution</span>
+                            </div>
+                        </div>
+                        <div class="timeline-item">
+                            <div class="timeline-marker"></div>
+                            <div class="timeline-content">
+                                <h4>MobiBot</h4>
+                                <p>AI-powered internal productivity assistant</p>
+                                <span class="timeline-tag">Gemini API</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="experience-highlight">
+                        <i class="fas fa-star"></i>
+                        <p><strong>Enterprise Excellence:</strong> Handling complex business requirements and team
+                            collaboration</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Education Section -->
+    <section id="education" class="education section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Education</h2>
+                <div class="title-underline"></div>
+            </div>
+
+            <div class="education-timeline">
+                <div class="education-item">
+                    <div class="education-marker">
+                        <i class="fas fa-graduation-cap"></i>
+                    </div>
+                    <div class="education-content">
+                        <div class="education-status current">Currently Pursuing</div>
+                        <h3 class="education-degree">Master of Computer Applications (MCA)</h3>
+                        <p class="education-institution">Lovely Professional University</p>
+                        <span class="education-year">2024 - Present</span>
+                    </div>
+                </div>
+
+                <div class="education-item">
+                    <div class="education-marker">
+                        <i class="fas fa-graduation-cap"></i>
+                    </div>
+                    <div class="education-content">
+                        <h3 class="education-degree">Bachelor of Computer Applications (BCA)</h3>
+                        <p class="education-institution">Manav Rachna University</p>
+                        <span class="education-year">2020 - 2023</span>
+                    </div>
+                </div>
+
+                <div class="education-item">
+                    <div class="education-marker">
+                        <i class="fas fa-school"></i>
+                    </div>
+                    <div class="education-content">
+                        <h3 class="education-degree">12th Standard</h3>
+                        <p class="education-institution">Uttarakhand Board</p>
+                        <span class="education-year">2019 - 2020</span>
+                    </div>
+                </div>
+
+                <div class="education-item">
+                    <div class="education-marker">
+                        <i class="fas fa-school"></i>
+                    </div>
+                    <div class="education-content">
+                        <h3 class="education-degree">10th Standard</h3>
+                        <p class="education-institution">Uttarakhand Board</p>
+                        <span class="education-year">2017 - 2018</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Blog Section -->
+    <section id="blog" class="blog section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Blog & Articles</h2>
+                <div class="title-underline"></div>
+                <p class="section-subtitle">Coming soon: Insights on Flutter development, best practices, and tech
+                    trends</p>
+            </div>
+
+            <div class="blog-grid">
+                <div class="blog-card coming-soon">
+                    <div class="blog-icon">
+                        <i class="fas fa-pen-nib"></i>
+                    </div>
+                    <h3>Coming Soon</h3>
+                    <p>Technical articles and tutorials on Flutter, state management, and mobile development</p>
+                </div>
+
+                <div class="blog-card coming-soon">
+                    <div class="blog-icon">
+                        <i class="fas fa-lightbulb"></i>
+                    </div>
+                    <h3>Best Practices</h3>
+                    <p>Sharing insights from real-world projects and enterprise applications</p>
+                </div>
+
+                <div class="blog-card coming-soon">
+                    <div class="blog-icon">
+                        <i class="fas fa-code-branch"></i>
+                    </div>
+                    <h3>Tech Deep Dives</h3>
+                    <p>In-depth exploration of advanced Flutter concepts and architectures</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Let's Work Together</h2>
+                <div class="title-underline"></div>
+                <p class="section-subtitle">If you're looking for a reliable Flutter Developer, let's build something
+                    amazing together</p>
+            </div>
+
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="contact-text">
+                        <h3>Get In Touch</h3>
+                        <p>
+                            Whether you need a mobile app from scratch, want to migrate your existing application,
+                            or require ongoing support, I'm here to help bring your vision to life.
+                        </p>
+                    </div>
+
+                    <div class="social-links">
+                        <a href="https://github.com/vikas-singh-kandari" target="_blank" rel="noopener noreferrer"
+                            class="social-link" aria-label="GitHub">
+                            <i class="fab fa-github"></i>
+                            <span>GitHub</span>
+                        </a>
+                        <a href="https://linkedin.com/in/vikas_s" target="_blank" rel="noopener noreferrer"
+                            class="social-link" aria-label="LinkedIn">
+                            <i class="fab fa-linkedin"></i>
+                            <span>LinkedIn</span>
+                        </a>
+                        <a href="mailto:vikassinghkandari1@gmail.com" class="social-link" aria-label="Email">
+                            <i class="fas fa-envelope"></i>
+                            <span>Email</span>
+                        </a>
+                        <a href="https://wa.me/+918449681236" target="_blank" rel="noopener noreferrer"
+                            class="social-link" aria-label="WhatsApp">
+                            <i class="fab fa-whatsapp"></i>
+                            <span>WhatsApp</span>
+                        </a>
+                    </div>
+
+                    <div class="websites-built">
+                        <h4>Live Websites</h4>
+                        <ul class="website-list">
+                            <li><a href="https://www.doclogbook.com/" target="_blank"
+                                    rel="noopener noreferrer">www.doclogbook.com</a></li>
+                            <li><a href="https://dealalead.com/" target="_blank"
+                                    rel="noopener noreferrer">dealalead.com</a></li>
+                            <li><span>RishikeshMagic (Coming Soon)</span></li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="contact-form-wrapper">
+                    <form id="contactForm" class="contact-form">
+                        <div class="form-group">
+                            <label for="contactName">Your Name</label>
+                            <input type="text" id="contactName" name="name" required placeholder="John Doe">
+                            <span class="form-error" id="nameError"></span>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="contactEmail">Your Email</label>
+                            <input type="email" id="contactEmail" name="email" required placeholder="john@example.com">
+                            <span class="form-error" id="emailError"></span>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="contactMessage">Your Message</label>
+                            <textarea id="contactMessage" name="message" required rows="5"
+                                placeholder="Tell me about your project..."></textarea>
+                            <span class="form-error" id="messageError"></span>
+                        </div>
+
+                        <button type="submit" class="btn btn-primary btn-full">
+                            <i class="fas fa-paper-plane"></i> Send Message
+                        </button>
+
+                        <div class="form-message" id="formMessage"></div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3 class="footer-title">Vikas Singh</h3>
+                    <p class="footer-text">Mobile App Engineer specializing in Flutter development</p>
+                </div>
+
+                <div class="footer-section">
+                    <h4 class="footer-heading">Quick Links</h4>
+                    <ul class="footer-links">
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#about">About</a></li>
+                        <li><a href="#projects">Projects</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-section">
+                    <h4 class="footer-heading">Connect</h4>
+                    <div class="footer-social">
+                        <a href="https://github.com/vikas-singh-kandari" target="_blank" rel="noopener noreferrer"
+                            aria-label="GitHub">
+                            <i class="fab fa-github"></i>
+                        </a>
+                        <a href="https://linkedin.com/in/vikas-singh" target="_blank" rel="noopener noreferrer"
+                            aria-label="LinkedIn">
+                            <i class="fab fa-linkedin"></i>
+                        </a>
+                        <a href="mailto:vikassinghkandari1@gmail.com" aria-label="Email">
+                            <i class="fas fa-envelope"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2026 Vikas Singh. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Custom JavaScript -->
+    <script src="js/script.js"></script>
+</body>
+
+</html>
